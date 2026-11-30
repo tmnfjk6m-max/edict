@@ -837,3 +837,13 @@ python3 scripts/skill_manager.py import-official-hub --agents menxia
   <sub>Governing AI with the wisdom of ancient empires</sub><br><br>
   <a href="#-朕的邸报公众号"><img src="https://img.shields.io/badge/公众号_cft0808-关注获取更新-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat"></a>
 </p>
+
+## 改進建議 / Feedback
+
+此倉長期開放改進窗口，舉凡錯漏、功能、用法與文件之議，皆樂於收受：
+
+- **開 Issue**：[使用「改進建議」範本](https://github.com/tmnfjk6m-max/edict/issues/new?template=improvement.yml)
+- **來信**：tmnfjk6m@icloud.com（飛書帳號統一信箱）
+- **全部專案總覽**：https://tmnfjk6m-max.github.io/project-feedback/
+
+Suggestions and bug reports are welcome via GitHub Issues or email (tmnfjk6m@icloud.com).
